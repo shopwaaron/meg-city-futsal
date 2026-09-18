@@ -50,7 +50,7 @@ All colors are defined as CSS custom properties in `styles.css` (`:root`).
 - `.body`: 400 weight, 15px, soft gray
 - `.coral-label` / `.caption`: JetBrains Mono, 11px, uppercase, letter-spacing `0.15em`
 
-Fonts are loaded from Google Fonts CDN (`fonts.googleapis.com`) with `font-display: swap` via a preload trick for performance.
+Both fonts are open-source (SIL Open Font License) and self-hosted from the site's `/fonts/` folder with `font-display: swap` (no requests to Google). Both are also free to download from Google Fonts for use in other tools.
 
 ---
 
@@ -152,14 +152,15 @@ All located at the project root (`C:\Users\awils\projects\meg-city-futsal\`):
 
 | File | Size | Purpose |
 |---|---|---|
-| `logo-mark-oncircle.png` | 592×592, 87KB | **Primary logo** — round emblem, black on white disc. Used in nav + footer |
+| `logo-mark-oncircle.png` | 592×592, 87KB | **Primary logo, full-resolution source** — round emblem, black on white disc. Use this one for print/other tools |
+| `logo-mark.webp` | 96×96, 4KB | Web-sized copy of the logo actually loaded in the site's nav + footer |
 | `favicon.png` | 10KB | Browser tab icon (white mark on transparent, small) |
 | `apple-touch-icon.png` | 12KB | iOS home-screen icon (solid dark background version) |
 | `og-image.jpg` | 1200×630, 97KB | Social share preview card (Facebook/Twitter/iMessage link previews) — logo + wordmark + tagline on dark background |
-| `background.jpg` | 117KB | Full-site fixed background photo (desktop) |
-| `background-mobile.jpg` | 112KB | Full-site fixed background photo (mobile crop/version) |
-| `ig-logo.png` | 128×128, 21KB | Official Instagram gradient camera icon — footer social button |
-| `fb-logo.png` | 128×128, 4KB | Official Facebook "f" icon (blue circle) — footer social button |
-| `x-logo.png` | 128×128, 3.5KB | X (Twitter) logo, white line-art on transparent — footer social button |
+| `background.jpg` / `background-mobile.jpg` | 1366×768, ~110KB each | Full-quality source background photos (desktop / mobile) |
+| `background.webp` / `background-mobile.webp` | 1366×768, 27KB / 22KB | Compressed copies the site actually loads |
+| `ig-logo.png` / `fb-logo.png` / `x-logo.png` | 128×128 | Source social icons (Instagram, Facebook, X) |
+| `ig-logo.webp` / `fb-logo.webp` / `x-logo.webp` | 48×48, 1–2KB | Web-sized copies used in the footer social buttons |
+| `fonts/inter-latin.woff2` / `fonts/jetbrains-mono-latin.woff2` | 48KB / 31KB | Self-hosted web fonts |
 
 **Not present in the project folder (would need to be sourced separately if needed elsewhere):** any raw/editable source file for the logo (e.g. `.ai`, `.svg`, `.psd`) — only flattened PNG exports exist. If you need a vector version for print or large-format use, it will need to be recreated or requested from whoever originally designed the mark.
