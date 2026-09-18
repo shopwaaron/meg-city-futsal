@@ -46,6 +46,27 @@ body::before {
   background-repeat: no-repeat;
 }
 a { color: inherit; text-decoration: none; }
+/* Links inside running text need more than color to stand out */
+main p a:not(.btn), .bullet-list a, .cost-note a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+/* Hidden until a keyboard user tabs to it */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: var(--coral);
+  color: #0a0a0a;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  transform: translateY(-200%);
+  transition: transform 0.15s;
+}
+.skip-link:focus { transform: translateY(0); }
 img { max-width: 100%; display: block; }
 ul, ol { list-style: none; }
 
@@ -63,7 +84,7 @@ ul, ol { list-style: none; }
   --txt:         #ffffff;
   --txt-soft:    #aaaaaa;
   --txt-mute:    #888888;
-  --txt-faint:   #555555;
+  --txt-faint:   #858585;
   --mono:        'JetBrains Mono', monospace;
   --radius:      14px;
   --radius-sm:   9px;
@@ -223,7 +244,8 @@ ul, ol { list-style: none; }
   border-color: var(--coral-bdr);
 }
 .tile .tile-label { margin-bottom: 10px; }
-.tile h3 { margin-bottom: 6px; }
+.tile h2, .tile h3 { margin-bottom: 6px; }
+.home-tiles .tile h2 { font-size: 1.17em; }
 .tile p { font-size: 13px; color: var(--txt-mute); line-height: 1.5; }
 .tile .arrow { margin-top: 14px; color: var(--coral); font-weight: 700; font-size: 13px; }
 
@@ -363,6 +385,7 @@ ul, ol { list-style: none; }
   border-radius: var(--radius);
   padding: 28px;
 }
+.value-card h3,
 .value-card h4 {
   font-size: 26px;
   font-weight: 900;
@@ -427,7 +450,7 @@ ul, ol { list-style: none; }
   font-size: 20px;
   flex-shrink: 0;
 }
-.step h4 { margin-bottom: 6px; }
+.step h3, .step h4 { margin-bottom: 6px; }
 .step p { font-size: 14px; color: var(--txt-soft); line-height: 1.55; }
 
 /* Checklist items */
@@ -450,7 +473,7 @@ ul, ol { list-style: none; }
   font-size: 14px;
   margin-bottom: 12px;
 }
-.check-item h5 { font-size: 14px; font-weight: 800; margin-bottom: 4px; }
+.check-item h3, .check-item h5 { font-size: 14px; font-weight: 800; margin-bottom: 4px; }
 .check-item p { font-size: 13px; color: var(--txt-mute); line-height: 1.5; }
 
 /* Contact rows */
@@ -752,6 +775,7 @@ ul, ol { list-style: none; }
 .social-btn:hover { border-color: var(--coral); transform: translateY(-2px); }
 .social-btn:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
 .social-btn img { width: 18px; height: 18px; object-fit: contain; }
+.footer-col h2,
 .footer-col h4 {
   font-family: var(--mono);
   font-size: 11px;
@@ -805,7 +829,7 @@ ul, ol { list-style: none; }
   gap: 14px;
 }
 .home-tiles .tile.featured { grid-row: span 2; }
-.home-tiles .tile.featured h3 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+.home-tiles .tile.featured h2, .home-tiles .tile.featured h3 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
 
 .why-section { background: var(--bg2); padding: 80px 0; border-top: 1px solid var(--bdr); }
 .why-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 60px; align-items: start; }
@@ -817,7 +841,7 @@ ul, ol { list-style: none; }
   padding: 22px;
 }
 .why-card .icon { font-size: 28px; font-weight: 900; color: var(--coral); margin-bottom: 10px; line-height: 1; }
-.why-card h4 { font-size: 15px; font-weight: 800; margin-bottom: 6px; }
+.why-card h3, .why-card h4 { font-size: 15px; font-weight: 800; margin-bottom: 6px; }
 .why-card p { font-size: 13px; color: var(--txt-mute); line-height: 1.5; }
 
 .seasons-section { padding: 80px 0; }
@@ -844,6 +868,10 @@ ul, ol { list-style: none; }
   line-height: 1;
   letter-spacing: -0.04em;
   pointer-events: none;
+}
+/* Decorative number drawn from data-num so it isn't read as page text */
+.season-card .bg-num::before {
+  content: attr(data-num);
 }
 .season-card h3 { font-size: 32px; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 6px; }
 .season-card .season-status { margin-bottom: 18px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }

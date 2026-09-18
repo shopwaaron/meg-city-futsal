@@ -55,6 +55,7 @@
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ============================================================
      NAVIGATION
@@ -95,6 +96,8 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- ============================================================
      HOME PAGE
 ============================================================ -->
@@ -116,18 +119,18 @@
       <div class="home-tiles">
         <a href="/aug-nov" class="tile featured" style="cursor:pointer;">
           <div class="tile-label coral-label">⚡ Aug–Nov Season</div>
-          <h3 id="home-tile-season">Fall Training</h3>
+          <h2 id="home-tile-season">Fall Training</h2>
           <p id="home-tile-desc">Weekly training, small-sided games, and local + regional competition. Open to ages 7–12.</p>
           <div class="arrow">View Details →</div>
         </a>
         <a href="/new-players" class="tile" style="cursor:pointer;">
           <div class="tile-label coral-label">Start Here</div>
-          <h3>New Players</h3>
+          <h2>New Players</h2>
           <p>First time? We'll walk you through everything.</p>
         </a>
         <div class="tile">
           <div class="tile-label coral-label">From</div>
-          <h3>$100/mo</h3>
+          <h2>$100/mo</h2>
           <p>4 sessions monthly. No contracts.</p>
         </div>
       </div>
@@ -166,22 +169,22 @@
       <div class="why-cards">
         <div class="why-card">
           <div class="icon">+</div>
-          <h4>More touches</h4>
+          <h3>More touches</h3>
           <p>Tight space means the ball is at your feet constantly.</p>
         </div>
         <div class="why-card">
           <div class="icon">⚡</div>
-          <h4>Faster decisions</h4>
+          <h3>Faster decisions</h3>
           <p>Quick pace forces players to think and react in real time.</p>
         </div>
         <div class="why-card">
           <div class="icon">◆</div>
-          <h4>Sharper technique</h4>
+          <h3>Sharper technique</h3>
           <p>The smaller ball rewards control, turns, and clean passing.</p>
         </div>
         <div class="why-card">
           <div class="icon">★</div>
-          <h4>Direct carryover</h4>
+          <h3>Direct carryover</h3>
           <p>Futsal skill translates straight to outdoor soccer performance.</p>
         </div>
       </div>
@@ -196,7 +199,7 @@
     <p class="lead mt-16">Players join us by season. Each one includes consistent weekly training, small-sided games, and the chance to compete locally and regionally.</p>
     <div class="seasons-grid">
       <a href="/aug-nov" class="season-card">
-        <div class="bg-num">01</div>
+        <div class="bg-num" data-num="01" aria-hidden="true"></div>
         <h3>Aug–Nov</h3>
         <div class="season-status">
           <div class="status-badge status-open" id="home-aug-badge">● Accepting Sign Ups</div>
@@ -210,7 +213,7 @@
         </div>
       </a>
       <a href="/jan-may" class="season-card">
-        <div class="bg-num">02</div>
+        <div class="bg-num" data-num="02" aria-hidden="true"></div>
         <h3>Jan–May</h3>
         <div class="season-status">
           <div class="status-badge status-coming" id="home-jan-badge">● Coming Soon</div>
@@ -272,6 +275,8 @@
 <!-- ============================================================
      FOOTER
 ============================================================ -->
+</main>
+
 <footer class="site-footer" id="siteFooter">
   <div class="container">
     <div class="footer-grid">
@@ -288,7 +293,7 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>Explore</h4>
+        <h2>Explore</h2>
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/new-players">New Players</a></li>
@@ -301,7 +306,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Get Started</h4>
+        <h2>Get Started</h2>
         <ul>
           <li><a href="https://megcityfutsal.sportngin.com/register/form/266783886" target="_blank" rel="noopener">Apply to Play</a></li>
           <li><a href="https://megcityfutsal.sportngin.com/register/form/218301052" target="_blank" rel="noopener">Register &amp; Waivers</a></li>
@@ -310,7 +315,7 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <h2>Contact</h2>
         <ul>
           <li><a href="tel:9092360798">(909) 236-0798</a></li>
           <li><a href="mailto:info@megcityfutsal.com">info@megcityfutsal.com</a></li>
@@ -320,7 +325,7 @@
     </div>
     <div class="footer-bottom">
       <div>© Meg City Futsal, LLC. All rights reserved.</div>
-      <div><a href="https://aaronwilsonllc.com/?utm_source=megcityfutsal&utm_medium=footer-credit" target="_blank" rel="noopener" style="color: inherit; text-decoration: none; font-size: 0.8rem; opacity: 0.75;">Designed by <strong>Aaron Wilson LLC</strong></a></div>
+      <div><a href="https://aaronwilsonllc.com/?utm_source=megcityfutsal&utm_medium=footer-credit" target="_blank" rel="noopener" style="color: inherit; text-decoration: none; font-size: 0.8rem;">Designed by <strong>Aaron Wilson LLC</strong></a></div>
       <div style="color:var(--txt-faint);">Rancho Cucamonga · Upland · Inland Empire</div>
     </div>
   </div>
