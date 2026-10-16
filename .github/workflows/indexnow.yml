@@ -1,0 +1,58 @@
+# Pings IndexNow (Bing, Yandex, Seznam, Naver) after a push to main has gone
+# live on Vercel, so changed pages get recrawled in minutes instead of days.
+# Google does not participate in IndexNow and is unaffected.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'styles.css'
+      - 'script.js'
+      - 'sitemap.xml'
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+# Don't let two deploys ping over each other; the newest one wins.
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # need the previous commit to see what changed
+
+      - name: Work out which pages changed
+        id: changed
+        run: |
+          if git rev-parse HEAD~1 >/dev/null 2>&1; then
+            FILES=$(git diff --name-only HEAD~1 HEAD | tr '\n' ' ')
+          else
+            FILES=""
+          fi
+          echo "files=$FILES" >> "$GITHUB_OUTPUT"
+          echo "Changed: $FILES"
+
+      - name: Wait for the new version to be live on megcityfutsal.com
+        run: |
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" https://megcityfutsal.com/ || true)
+            if [ "$code" = "200" ]; then
+              echo "Site is responding (attempt $i)."
+              # Vercel swaps the deployment in moments after the push; give it
+              # a little margin so crawlers fetch the new version, not the old.
+              sleep 30
+              exit 0
+            fi
+            echo "Attempt $i: got '$code', retrying in 10s..."
+            sleep 10
+          done
+          echo "Site did not return 200 in time; skipping submission."
+          exit 1
+
+      - name: Submit changed URLs to IndexNow
+        run: node scripts/indexnow.mjs --changed ${{ steps.changed.outputs.files }}
