@@ -1080,7 +1080,8 @@ ul, ol { list-style: none; }
 .btn-block { width: 100%; justify-content: center; }
 .nav-logo img { height: 38px; width: auto; }
 .footer-brand img { height: 32px; width: auto; }
-.footer-credit { color: inherit; text-decoration: none; font-size: 0.8rem; }
+.footer-credit { color: inherit; text-decoration: none; font-size: 0.8rem; display: inline-block; padding: 8px 0; }
+[id] { scroll-margin-top: 80px; }
 .staff-card { padding: 32px; display: flex; flex-direction: column; gap: 16px; }
 .staff-card:hover { transform: none; }
 .meta-val-sm { font-size: 14px; }
@@ -1175,23 +1176,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   background: linear-gradient(160deg, rgba(255,90,95,0.14), var(--bg2) 55%);
 }
 .season-card.is-lead::after {
-  content: "Up next";
+  content: "";
   position: absolute;
-  top: 18px;
-  left: -34px;
-  width: 140px;
-  transform: rotate(-35deg);
+  top: 0; left: 0; right: 0;
+  height: 4px;
   background: var(--coral);
-  color: #0a0a0a;
-  font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  text-align: center;
-  padding: 4px 0;
 }
-.season-card.is-lead h3 { padding-left: 18px; }
+
 .season-card .bg-num { opacity: 0.12; }
 .season-card.is-lead .bg-num { opacity: 0.28; }
 
