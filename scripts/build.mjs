@@ -92,7 +92,7 @@ function signupSteps(heading = true) {
         <div class="signup-num" aria-hidden="true">2</div>
         <div>
           <h3>Book a first session <span class="signup-tag">New players</span></h3>
-          <p>Every new player is evaluated at their first session, so a coach needs to be there. Contact us to set a time.</p>
+          <p>Every new player is evaluated at their first session, so an extra coach may need to be there. Contact us to set a time.</p>
           <a href="/contact" class="btn btn-outline btn-sm">Contact Us</a>
         </div>
       </li>
