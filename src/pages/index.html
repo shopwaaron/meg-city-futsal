@@ -1,0 +1,165 @@
+---
+title: Meg City Futsal | Youth Futsal in Rancho Cucamonga & the Inland Empire
+description: Year-round youth futsal in Rancho Cucamonga, Upland, and the Inland Empire. Development and competitive programs for ages 7-12. Two seasons a year.
+---
+<div class="home-hero">
+  <svg class="court-lines" viewBox="-12 -2 424 204" aria-hidden="true" focusable="false">
+    <rect x="0" y="0" width="400" height="200"/>
+    <line x1="200" y1="0" x2="200" y2="200"/>
+    <circle cx="200" cy="100" r="30"/>
+    <circle class="spot" cx="200" cy="100" r="2"/>
+    <path d="M0,25 A60,60 0 0 1 60,85 L60,115 A60,60 0 0 1 0,175"/>
+    <path d="M400,25 A60,60 0 0 0 340,85 L340,115 A60,60 0 0 0 400,175"/>
+    <circle class="spot" cx="60" cy="100" r="2"/><circle class="spot" cx="100" cy="100" r="2"/>
+    <circle class="spot" cx="340" cy="100" r="2"/><circle class="spot" cx="300" cy="100" r="2"/>
+    <rect x="-10" y="85" width="10" height="30"/>
+    <rect x="400" y="85" width="10" height="30"/>
+  </svg>
+  <div class="container">
+    <div class="home-hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> {{leadEyebrow}}</div>
+        <h1 class="display display-hero">EXPERIENCE<span class="mobile-break"> MEG CITY</span></h1>
+        <p class="lead mt-24">Year-round youth futsal in Rancho Cucamonga, Upland, and the Inland Empire. Build technique, confidence, and game intelligence in the fastest version of the beautiful game. Ages 7–12.</p>
+        <div class="btn-group mt-32">
+          <a href="#sign-up" class="btn btn-primary">Sign Up for {{lead.name}} →</a>
+          <a href="/new-players" class="btn btn-outline">New to Futsal?</a>
+        </div>
+      </div>
+      <div class="home-tiles">
+        <a href="{{lead.path}}" class="tile featured">
+          <div class="tile-label coral-label">⚡ {{lead.name}} Season</div>
+          <h2>{{lead.tile}}</h2>
+          <p>Weekly training, small-sided games, and local + regional competition. Open to ages 7–12.</p>
+          <div class="arrow">View Details →</div>
+        </a>
+        <a href="/new-players" class="tile">
+          <div class="tile-label coral-label">Start Here</div>
+          <h2>New Players</h2>
+          <p>First time? We'll walk you through everything.</p>
+        </a>
+        <a href="{{lead.path}}#pricing" class="tile">
+          <div class="tile-label coral-label">From</div>
+          <h2>${{minPrice}}/mo</h2>
+          <p>4 sessions monthly. No contracts.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="stat-bar">
+      <div class="stat-item">
+        <div class="val">2x</div>
+        <div class="lbl">Seasons per year</div>
+      </div>
+      <div class="stat-item">
+        <div class="val">7–12</div>
+        <div class="lbl">Player ages</div>
+      </div>
+      <div class="stat-item">
+        <div class="val">2</div>
+        <div class="lbl">Training cities</div>
+      </div>
+      <div class="stat-item">
+        <div class="val">${{minPrice}}+</div>
+        <div class="lbl">Per month</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Rancho Cucamonga</span><span>Upland</span><span>Inland Empire</span><span>Ages 7–12</span><span>Boys &amp; Girls</span><span>Two seasons a year</span>
+    <span>Rancho Cucamonga</span><span>Upland</span><span>Inland Empire</span><span>Ages 7–12</span><span>Boys &amp; Girls</span><span>Two seasons a year</span>
+  </div>
+</div>
+
+<div class="why-section">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="coral-label">What is futsal?</span>
+        <h2 class="heading-lg mt-12">The fastest version of the <span class="coral">beautiful game</span>.</h2>
+        <p class="body mt-16">Futsal is a small-sided game played with a smaller, low-bounce ball. The tight space and quick pace give players far more touches and force faster decisions — building the close control and game intelligence that carry directly into outdoor soccer.</p>
+        <p class="body mt-12">It's the game that shaped the world's best players — and we've built our program around it.</p>
+      </div>
+      <div class="why-cards">
+        <div class="why-card">
+          <div class="icon" aria-hidden="true">+</div>
+          <h3>More touches</h3>
+          <p>Tight space means the ball is at your feet constantly.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon" aria-hidden="true">⚡</div>
+          <h3>Faster decisions</h3>
+          <p>Quick pace forces players to think and react in real time.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon" aria-hidden="true">◆</div>
+          <h3>Sharper technique</h3>
+          <p>The smaller ball rewards control, turns, and clean passing.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon" aria-hidden="true">★</div>
+          <h3>Direct carryover</h3>
+          <p>Futsal skill translates straight to outdoor soccer performance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="seasons-section">
+  <div class="container">
+    <span class="coral-label">Two seasons · Year-round development</span>
+    <h2 class="heading-lg mt-12">Pick the season that<br>works for your player.</h2>
+    <p class="lead mt-16">Players join us by season. Each one includes consistent weekly training, small-sided games, and the chance to compete locally and regionally.</p>
+    <div class="seasons-grid">
+      {{seasonCards}}
+    </div>
+    <a href="/off-season" class="tile tile-row">
+      <div>
+        <div class="tile-label coral-label">Between seasons</div>
+        <h3>Off-Season Camps</h3>
+        <p>December, June &amp; July: camps on select dates instead of our regular weekly schedule.</p>
+      </div>
+      <div class="arrow">See Camp Details →</div>
+    </a>
+  </div>
+</div>
+
+<div class="section section-alt">
+  <div class="container">
+    {{signupSteps}}
+    <p class="body mt-24">Questions first? Read the <a href="/faq">parent FAQ</a> or call <a href="{{contact.phoneHref}}">{{contact.phone}}</a>.</p>
+  </div>
+</div>
+
+<!-- Live Instagram feed via LightWidget (@megcityfutsal). Manage it at lightwidget.com. -->
+<div class="ig-section">
+  <div class="container">
+    <div class="ig-head">
+      <div>
+        <span class="coral-label">On the court</span>
+        <h2 class="heading-lg mt-12">Follow <span class="coral">@megcityfutsal</span></h2>
+        <p class="lead mt-16 ig-lead">See training clips, game-day highlights, and behind-the-scenes moments from our sessions.</p>
+      </div>
+      <a href="{{links.instagram}}" {{ext}} class="btn btn-primary">Follow on Instagram →</a>
+    </div>
+    <div class="ig-feed">
+      <script src="https://cdn.lightwidget.com/widgets/lightwidget.js" defer></script>
+      <iframe src="https://cdn.lightwidget.com/widgets/1c678e146f575938aac200c6d6c85c42.html" loading="lazy" scrolling="no" class="lightwidget-widget" title="Meg City Futsal Instagram feed"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="cta-block">
+  <div class="container">
+    <h2 class="heading-lg">Ready to get on the <span class="coral">court</span>?</h2>
+    <p>New to futsal? Start with our short guide for families. Ready to join? The sign-up steps take you from waiver to first session.</p>
+    <div class="btn-group btn-group-center">
+      <a href="#sign-up" class="btn btn-primary">See the Sign-Up Steps →</a>
+      <a href="/new-players" class="btn btn-outline">I'm New, Start Here</a>
+    </div>
+  </div>
+</div>

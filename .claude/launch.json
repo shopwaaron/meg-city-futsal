@@ -4,7 +4,12 @@
     {
       "name": "meg-city-futsal",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve", "-l", "3456", "."],
+      "runtimeArgs": [
+        "serve",
+        "-l",
+        "3456",
+        "dist"
+      ],
       "port": 3456
     }
   ]

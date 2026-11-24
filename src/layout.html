@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{robots}}
+<meta name="google-site-verification" content="Txp-in6D6bvxMwkqkDALg90oSPfMx3MPjh3uKECRge0" />
+<meta name="theme-color" content="#0a0a0a">
+
+{{jsonLd}}
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meg City Futsal">
+<meta property="og:url" content="{{url}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="https://megcityfutsal.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@megcityfutsal">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="https://megcityfutsal.com/og-image.jpg">
+
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site-nav" id="siteNav" aria-label="Main">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Meg City Futsal, go to home">
+        <img src="/logo-mark.webp" alt="" width="96" height="96">
+        Meg City Futsal
+      </a>
+      <div class="nav-links">
+        {{nav}}
+      </div>
+      <a class="nav-register" href="{{navCta.href}}"{{navCta.attrs}}>{{navCta.label}}</a>
+      <button type="button" class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    {{mobileNav}}
+    <a class="mobile-register" href="{{navCta.href}}"{{navCta.attrs}}>{{navCta.label}} →</a>
+  </div>
+</nav>
+
+<main id="main">
+{{content}}
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="/logo-mark.webp" alt="" width="96" height="96">
+          Meg City Futsal
+        </div>
+        <p class="footer-tagline">Year-round youth futsal in Rancho Cucamonga, Upland, and the Inland Empire. Building complete players in Southern California.</p>
+        <div class="footer-socials">
+          <a href="{{links.instagram}}" {{ext}} class="social-btn" aria-label="Instagram"><img src="/ig-logo.webp" alt="" width="48" height="48"></a>
+          <a href="{{links.facebook}}" {{ext}} class="social-btn" aria-label="Facebook"><img src="/fb-logo.webp" alt="" width="48" height="48"></a>
+          <a href="{{links.x}}" {{ext}} class="social-btn" aria-label="X (Twitter)"><img src="/x-logo.webp" alt="" width="48" height="48"></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/new-players">New Players</a></li>
+          {{seasonFooter}}
+          <li><a href="/off-season">Off-Season Camps</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/staff">Staff</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Get Started</h2>
+        <ul>
+          <li><a href="/new-players#sign-up">How to Sign Up</a></li>
+          <li><a href="{{links.waiver}}" {{ext}}>Player Waiver</a></li>
+          <li><a href="/faq">Parent FAQ</a></li>
+          <li><a href="{{links.shop}}" {{ext}}>Shop Gear</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="{{contact.phoneHref}}">{{contact.phone}}</a></li>
+          <li><a href="mailto:{{contact.email}}">{{contact.email}}</a></li>
+          <li>Mailing address:<br>{{contact.street}}<br>{{contact.city}}, {{contact.region}} {{contact.zip}}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© Meg City Futsal, LLC. All rights reserved.</div>
+      <div><a class="footer-credit" href="https://aaronwilsonllc.com/?utm_source=megcityfutsal&amp;utm_medium=footer-credit" {{ext}}>Designed by <strong>Aaron Wilson LLC</strong></a></div>
+      <div>Rancho Cucamonga · Upland · Inland Empire</div>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta">
+  <a href="/new-players#sign-up" class="btn btn-primary">Sign Up →</a>
+  <a href="{{contact.phoneHref}}" class="btn btn-outline">Call</a>
+</div>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

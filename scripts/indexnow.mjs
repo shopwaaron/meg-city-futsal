@@ -30,23 +30,28 @@ const changedFiles = args.includes('--changed')
 
 /** Every public URL, read from the sitemap so there's one source of truth. */
 function sitemapUrls() {
-  const xml = readFileSync(join(root, 'sitemap.xml'), 'utf8');
+  const xml = readFileSync(join(root, 'public', 'sitemap.xml'), 'utf8');
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 }
 
 /** Map a changed file to the URL(s) it affects. */
 function urlsForChangedFiles(files) {
   const all = sitemapUrls();
-  // Shared assets change how every page looks or behaves -> resubmit everything.
-  const sitewide = /^(styles\.css|script\.js|sitemap\.xml|vercel\.json)$/;
+  // Shared files change how every page looks or behaves -> resubmit everything.
+  const sitewide = /^(site\.config\.mjs|src\/layout\.html|public\/(styles\.css|script\.js|sitemap\.xml)|vercel\.json|scripts\/build\.mjs)$/;
   if (files.some(f => sitewide.test(f))) return all;
 
   const urls = new Set();
   for (const file of files) {
-    const m = /^([a-z0-9-]+)\.html$/.exec(file);
+    // One template renders both season pages.
+    if (file === 'src/pages/season.html') {
+      for (const p of ['/jan-may', '/aug-nov']) urls.add(`https://${HOST}${p}`);
+      continue;
+    }
+    const m = /^src\/pages\/([a-z0-9-]+)\.html$/.exec(file);
     if (!m) continue;
     const name = m[1];
-    if (name === 'admin' || name === '404') continue; // not public / not indexable
+    if (name === '404') continue; // not indexable
     const path = name === 'index' ? '/' : `/${name}`;
     const url = `https://${HOST}${path}`;
     if (all.includes(url)) urls.add(url);

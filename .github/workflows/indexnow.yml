@@ -7,10 +7,10 @@ on:
   push:
     branches: [main]
     paths:
-      - '**.html'
-      - 'styles.css'
-      - 'script.js'
-      - 'sitemap.xml'
+      - 'src/**'
+      - 'public/**'
+      - 'site.config.mjs'
+      - 'vercel.json'
   workflow_dispatch: # lets you run it by hand from the Actions tab
 
 # Don't let two deploys ping over each other; the newest one wins.

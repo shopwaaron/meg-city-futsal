@@ -1,0 +1,81 @@
+---
+note: Rendered once per season from site.config.mjs (jan-may.html and aug-nov.html).
+---
+<div class="section">
+  <div class="container">
+    <div class="eyebrow"><span class="dot"></span> {{season.eyebrow}}</div>
+    <h1 class="display">The <span class="coral">{{season.name}}</span><br>Season.</h1>
+    <p class="lead mt-24 measure">{{season.lead}}</p>
+    <div class="btn-group mt-32">
+      <a href="#sign-up" class="btn btn-primary">How to Sign Up →</a>
+      <a href="#schedule" class="btn btn-outline">See the Schedule</a>
+    </div>
+    <div class="meta-strip">
+      <div>
+        <span class="lbl coral-label">Season</span>
+        <div class="val">{{season.name}}</div>
+      </div>
+      <div>
+        <span class="lbl coral-label">Ages</span>
+        <div class="val">7 – 12</div>
+      </div>
+      <div>
+        <span class="lbl coral-label">From</span>
+        <div class="val">${{minPrice}}/mo</div>
+      </div>
+      <div>
+        <span class="lbl coral-label">Status</span>
+        <div class="val status-val status-val-{{season.status}}">{{season.statusText}}</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section section-alt">
+  <div class="container">
+    <span class="coral-label">What's included</span>
+    <h2 class="heading-lg mt-12">{{season.includedHeading}}</h2>
+    <ul class="bullet-list mt-24 measure">
+      <li><strong>Weekly training</strong> led by <a href="/staff">experienced coaches</a></li>
+      <li><strong>Technical work</strong> — dribbling, turns, passing, receiving, shooting</li>
+      <li><strong>Small-sided games</strong> (3v3, 4v4) for maximum touches</li>
+      <li><strong>Tactics</strong> — {{season.tactics}}</li>
+      <li><strong>Skill-based groupings</strong> — players are placed by age, experience, and ability</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section" id="schedule">
+  <div class="container">
+    <span class="coral-label">Training schedule</span>
+    <h2 class="heading-lg mt-12">Weekly sessions<br>by group.</h2>
+    <p class="lead mt-16 measure-sm">{{scheduleIntro}}</p>
+    <p class="body mt-12 measure-sm fine-print">{{scheduleLocation}}</p>
+    {{season.schedule}}
+  </div>
+</div>
+
+<div class="section section-alt" id="pricing">
+  <div class="container">
+    <span class="coral-label">Training cost</span>
+    <h2 class="heading-lg mt-12">Simple,<br>flexible pricing.</h2>
+    {{pricingCard}}
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    {{signupSteps}}
+  </div>
+</div>
+
+<div class="cta-block">
+  <div class="container">
+    <h2 class="heading-lg">Ready for the <span class="coral">{{season.ctaWord}}</span>?</h2>
+    <p>New to the game? Check our New Players page first, or read the parent FAQ.</p>
+    <div class="btn-group btn-group-center">
+      <a href="/new-players" class="btn btn-primary">New Players →</a>
+      <a href="/faq" class="btn btn-outline">Parent FAQ</a>
+    </div>
+  </div>
+</div>
