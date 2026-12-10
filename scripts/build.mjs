@@ -71,11 +71,12 @@ const navCta = links.register
   : { href: '/new-players#sign-up', label: 'Sign Up', attrs: '' };
 
 function signupSteps(heading = true) {
-  const step3 = links.register
-    ? `<p>Pick a plan and complete registration for the ${lead.name} season online.</p>
+  // Club's order (12/2026): register first; if no program is open, sign the general waiver for a tryout/evaluation.
+  const step1 = links.register
+    ? `<p>Register for the ${lead.name} season online. Registering doesn't guarantee a spot: every new player is evaluated before joining the program.</p>
           <a href="${links.register}" ${ext} class="btn btn-primary btn-sm">Register →</a>`
-    : `<p>Online registration for ${lead.name} isn't open yet. Email us and the club will help you get registered.</p>
-          <a href="mailto:${contact.email}?subject=${encodeURIComponent(lead.name + ' registration')}" class="btn btn-primary btn-sm">Email to Register →</a>`;
+    : `<p>Online registration for ${lead.name} isn't open yet. Email us and the club will let you know when it opens.</p>
+          <a href="mailto:${contact.email}?subject=${encodeURIComponent(lead.name + ' registration')}" class="btn btn-primary btn-sm">Email Us →</a>`;
   return `<div class="signup" id="sign-up">
     ${heading ? `<span class="coral-label">How to sign up</span>
     <h2 class="heading-lg mt-12">Three steps to the <span class="coral">court</span>.</h2>` : ''}
@@ -83,24 +84,24 @@ function signupSteps(heading = true) {
       <li class="signup-step">
         <div class="signup-num" aria-hidden="true">1</div>
         <div>
-          <h3>Sign the player waiver</h3>
-          <p>Required before any evaluation or training session. It collects no payment.</p>
-          <a href="${links.waiver}" ${ext} class="btn btn-outline btn-sm">Player Waiver →</a>
+          <h3>Complete the registration form</h3>
+          ${step1}
         </div>
       </li>
       <li class="signup-step">
         <div class="signup-num" aria-hidden="true">2</div>
         <div>
-          <h3>Book a first session <span class="signup-tag">New players</span></h3>
-          <p>Every new player is evaluated at their first session, so an extra coach may need to be there. Contact us to set a time.</p>
-          <a href="/contact" class="btn btn-outline btn-sm">Contact Us</a>
+          <h3>Sign the player waiver <span class="signup-tag">If needed</span></h3>
+          <p>No program open? Complete the club's general player waiver so your player can join a tryout or evaluation. It collects no payment.</p>
+          <a href="${links.waiver}" ${ext} class="btn btn-outline btn-sm">Player Waiver →</a>
         </div>
       </li>
       <li class="signup-step">
         <div class="signup-num" aria-hidden="true">3</div>
         <div>
-          <h3>Register for the season</h3>
-          ${step3}
+          <h3>Book a first session <span class="signup-tag">New players</span></h3>
+          <p>Every new player is evaluated at their first session, so an extra coach may need to be there. Contact us to set a time.</p>
+          <a href="/contact" class="btn btn-outline btn-sm">Contact Us</a>
         </div>
       </li>
     </ol>
@@ -117,7 +118,7 @@ function seasonCards() {
         </div>
         <p>${s.card}</p>
         <div class="season-meta">
-          <span>Ages 7–12</span>
+          <span>Born 2013–2019</span>
           <span>From $${minPrice}/mo</span>
           <span>View details →</span>
         </div>
@@ -180,7 +181,7 @@ const org = {
   name: 'Meg City Futsal',
   legalName: 'Meg City Futsal, LLC',
   sport: 'Futsal',
-  description: 'Year-round youth futsal training in Rancho Cucamonga, Upland, and the Inland Empire for boys and girls ages 7-12.',
+  description: 'Year-round youth futsal training in Rancho Cucamonga, Upland, and the Inland Empire for boys and girls born in late 2013 through late 2019.',
   url: `${SITE}/`,
   logo: `${SITE}/logo-mark-oncircle.png`,
   image: `${SITE}/og-image.jpg`,

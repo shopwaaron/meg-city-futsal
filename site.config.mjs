@@ -19,10 +19,11 @@
 export const leadSeason = 'jan'; // 'jan' or 'aug': whichever season the site promotes first
 
 export const links = {
-  // Season registration (payment). Closed 10/01/2026; waiting on the club's new Jan–May link.
-  register: '',
-  // Player waiver. Required before evaluations and training; collects no payment.
-  waiver: 'https://megcityfutsal.sportngin.com/register/form/266783886',
+  // Season registration: "Meg City Experience 2027 Season One" (Jan–May). Families do this first.
+  // It doesn't guarantee a spot; every new player is evaluated before being accepted.
+  register: 'https://megcityfutsal.sportngin.com/register/form/067164351',
+  // 2027 general player waiver: for tryouts/evaluations when no program is open. Collects no payment.
+  waiver: 'https://megcityfutsal.sportngin.com/register/form/532902957',
   shop: 'https://stimulusathletic.com/collections/meg-city-futsal',
   instagram: 'https://www.instagram.com/megcityfutsal/',
   facebook: 'https://www.facebook.com/MegCityFutsal',
@@ -86,8 +87,8 @@ export const seasons = {
     label: 'Spring Season',
     status: 'open', // 'open' | 'coming' | 'closed'
     title: 'Jan–May Season | Meg City Futsal Spring Training',
-    description: "Join Meg City Futsal's Jan–May season. Weekly training, small-sided games, and local competition for youth futsal players ages 7-12.",
-    lead: 'The heart of the spring competitive calendar. Weekly training, small-sided games, and opportunities to compete in local and regional events. Players ages 7–12, boys and girls.',
+    description: "Join Meg City Futsal's Jan–May season. Weekly training, small-sided games, and local competition for youth futsal players born in late 2013 through late 2019.",
+    lead: 'The heart of the spring competitive calendar. Weekly training, small-sided games, and opportunities to compete in local and regional events. Boys and girls born in late 2013 through late 2019.',
     card: 'Spring training through the heart of the competitive calendar. Weekly sessions, small-sided games, local + regional events.',
     tile: 'Spring Training',
     includedHeading: 'Built for<br>development.',
@@ -101,7 +102,7 @@ export const seasons = {
     label: 'Fall Season',
     status: 'coming',
     title: 'Aug–Nov Season | Meg City Futsal Fall Training',
-    description: "Join Meg City Futsal's Aug–Nov season. Weekly training, small-sided games, and regional competition for youth futsal players ages 7-12.",
+    description: "Join Meg City Futsal's Aug–Nov season. Weekly training, small-sided games, and regional competition for youth futsal players born in late 2013 through late 2019.",
     lead: 'The fall arc of our year-round program, when players sharpen their game heading into winter regional events. Weekly training, small-sided games, and competitive opportunities for those ready.',
     card: 'Fall arc preparing players for winter regional events. Weekly training and competitive opportunities for those ready.',
     tile: 'Fall Training',
