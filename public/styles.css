@@ -933,6 +933,9 @@ ul, ol { list-style: none; }
   .footer-grid { grid-template-columns: 1fr; }
   .meta-strip { gap: 20px; }
   .stat-bar { grid-template-columns: 1fr 1fr; }
+  /* "2013–19" has to fit a half-width cell on a 375px phone */
+  .stat-item { padding: 20px 16px; }
+  .stat-item .val { font-size: 30px; }
 }
 
 /* ── Schedule component ── */
