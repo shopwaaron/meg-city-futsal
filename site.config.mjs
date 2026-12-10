@@ -76,7 +76,7 @@ export const pricing = {
     { name: '1 player · 1 day/week', detail: '4 sessions/month · Fridays or Sundays', price: 100 },
     { name: '2 players · 1 day/week <em>or</em> 1 player · both days', detail: '4 sessions/month per player', price: 180 },
   ],
-  note: 'Fees do not include training tops, equipment, games, events, ref fees, tournament fees, or travel. Games and events are not a guaranteed part of the program. Match uniforms are issued before each event and returned to the club. No contracts. No refunds once a month’s program has started; cancellations and credits are explained in the <a href="/faq#cancellations">FAQ</a>. Sibling discounts available. Call <a href="tel:9092360798">(909) 236-0798</a> for details.',
+  note: 'Fees do not include training tops, equipment, games, events, ref fees, tournament fees, or travel. Games and events are not a guaranteed part of the program. Match uniforms are issued before each event and returned to the club. No contracts. All payments are final, with no refunds; cancellations and credits are explained in the <a href="/faq#cancellations">FAQ</a>. Sibling discounts available. Call <a href="tel:9092360798">(909) 236-0798</a> for details.',
 };
 
 export const seasons = {
