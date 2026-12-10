@@ -184,7 +184,7 @@ const org = {
   description: 'Year-round youth futsal training in Rancho Cucamonga, Upland, and the Inland Empire for boys and girls born in late 2013 through late 2019.',
   url: `${SITE}/`,
   logo: `${SITE}/logo-mark-oncircle.png`,
-  image: `${SITE}/og-image.jpg`,
+  image: `${SITE}/og-image.png`,
   telephone: contact.phoneIntl,
   email: contact.email,
   address: {
