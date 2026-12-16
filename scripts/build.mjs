@@ -18,7 +18,7 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = await import(pathToFileURL(join(root, 'site.config.mjs')).href);
-const { leadSeason, links, contact, schedule, pricing, seasons } = cfg;
+const { leadSeason, links, contact, schedule, pricing, seasons, honors = [] } = cfg;
 
 const SITE = 'https://megcityfutsal.com';
 const dist = join(root, 'dist');
@@ -164,6 +164,17 @@ function scheduleTables(s) {
     </div>`;
 }
 
+function honorCards() {
+  return `<ul class="honors-grid">
+      ${honors.map(h => `<li class="honor-card">
+        <div class="honor-top"><span class="honor-year">${h.year}</span><span class="honor-team">${h.team}</span></div>
+        <div class="honor-result">${h.result}</div>
+        <div class="honor-event">${h.event}</div>
+        ${h.note ? `<p class="honor-note">${h.note}</p>` : ''}
+      </li>`).join('\n      ')}
+    </ul>`;
+}
+
 function pricingCard() {
   return `<div class="cost-card mt-24">
       ${pricing.rows.map(r => `<div class="cost-row">
@@ -197,6 +208,7 @@ const org = {
   },
   areaServed: ['Rancho Cucamonga', 'Upland', 'Inland Empire', 'Southern California'],
   sameAs: [links.instagram, links.facebook, links.x],
+  ...(honors.length && { award: honors.map(h => `${h.year} ${h.event}: ${h.result} (${h.team})`) }),
 };
 
 function jsonLd(page) {
@@ -285,7 +297,7 @@ for (const page of pages) {
     scheduleIntro: schedule.intro,
     scheduleLocation: schedule.locationNote,
     leadEyebrow: lead.status === 'open' ? `Now enrolling · ${lead.name} Season` : 'Year-round youth futsal',
-    seasonCards, pricingCard,
+    seasonCards, pricingCard, honorCards,
     signupSteps: () => signupSteps(true),
     signupStepsCompact: () => signupSteps(false),
   };

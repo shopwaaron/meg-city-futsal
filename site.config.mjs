@@ -111,3 +111,22 @@ export const seasons = {
     ctaWord: 'fall season',
   },
 };
+
+// Club results, newest first. Shown on the homepage and About page, and listed for search engines.
+// Source: the club's Instagram posts. Only add results the club has announced.
+export const honors = [
+  {
+    year: '2026',
+    result: 'Southwest Regional Champions',
+    event: 'US Youth Futsal Southwest Regional',
+    team: 'U13 Boys',
+    note: 'Won in San Diego and qualified for the National Championships in Virginia.',
+  },
+  {
+    year: '2026',
+    result: 'National Champions',
+    event: 'US Futsal National Championship',
+    team: '2010/2011 Boys',
+    note: '',
+  },
+];
