@@ -24,7 +24,7 @@ export const links = {
   register: 'https://megcityfutsal.sportngin.com/register/form/067164351',
   // 2027 general player waiver: for tryouts/evaluations when no program is open. Collects no payment.
   waiver: 'https://megcityfutsal.sportngin.com/register/form/532902957',
-  shop: 'https://stimulusathletic.com/collections/meg-city-futsal',
+  shop: 'https://stimulusathletic.com/collections/meg-city-futsal-experience-program',
   instagram: 'https://www.instagram.com/megcityfutsal/',
   facebook: 'https://www.facebook.com/MegCityFutsal',
   x: 'https://twitter.com/megcityfutsal',
