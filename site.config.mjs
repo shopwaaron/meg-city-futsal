@@ -51,7 +51,7 @@ export const schedule = {
       label: 'Fridays',
       columns: ['Boys — Rancho Cucamonga', 'Girls — Rancho Cucamonga'],
       rows: [
-        { hour: '5 PM', range: '5:00 – 6:00', cells: [['Born 2018 / 2019', 'Intermediate'], ['Born 2017 / 2018', 'Intermediate']] },
+        { hour: '5 PM', range: '5:00 – 6:00', cells: [['Born 2017–2019', 'Intermediate'], ['Born 2017–2019', 'Intermediate']] },
         { hour: '6 PM', range: '6:00 – 7:00', cells: [['Born 2016 / 2017', 'Intermediate / Advanced'], ['Born 2015 / 2016', 'Intermediate / Advanced']] },
         { hour: '7 PM', range: '7:00 – 8:00', cells: [['Born 2014 / 2015', 'Intermediate / Advanced'], ['Born 2013 / 2014', 'Intermediate / Advanced']] },
       ],
@@ -62,7 +62,7 @@ export const schedule = {
       label: 'Sundays',
       columns: ['Boys — Upland / Rancho Cucamonga', 'Girls — Upland / Rancho Cucamonga'],
       rows: [
-        { hour: '5 PM', range: '5:00 – 6:00', cells: [['Boys', 'Intermediate'], ['Girls', 'Intermediate']] },
+        { hour: '5 PM', range: '5:00 – 6:00', cells: [['Born 2017–2019', 'Intermediate'], ['Born 2017–2019', 'Intermediate']] },
         { hour: '6 PM', range: '6:00 – 7:00', cells: [['Boys', 'Advanced', true], ['Girls', 'Advanced', true]] },
         { hour: '7 PM', range: '7:00 – 8:00', cells: [['Boys', 'Advanced', true], ['Girls', 'Advanced', true]] },
       ],
