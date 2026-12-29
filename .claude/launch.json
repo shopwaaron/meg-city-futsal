@@ -5,6 +5,7 @@
       "name": "meg-city-futsal",
       "runtimeExecutable": "npx",
       "runtimeArgs": [
+        "--yes",
         "serve",
         "-l",
         "3456",
